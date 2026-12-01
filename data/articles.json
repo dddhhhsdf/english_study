@@ -1,0 +1,95 @@
+{
+  "updatedAt": "2026-12-01 07:00 UTC+8",
+  "articles": [
+    {
+      "id": "cd-001",
+      "source": "China Daily",
+      "category": "双语新闻 · 科技与教育",
+      "level": "B1-B2",
+      "date": "2026-12-01",
+      "readTime": "4 分钟",
+      "title": "AI Study Tools Reshape How Students Build Reading Habits",
+      "titleZh": "人工智能学习工具正在重塑学生的阅读习惯",
+      "summary": "越来越多的学习者借助轻量化双语阅读工具，在真实新闻语境中积累词汇与地道表达。",
+      "url": "https://language.chinadaily.com.cn/news_bilingual/",
+      "paragraphs": [
+        {
+          "en": "Across universities and self-study communities, a quiet shift is underway in how learners approach foreign-language reading. Rather than memorizing isolated word lists, more readers are turning to bite-sized bilingual news every morning.",
+          "zh": "在高校和自学群体中，学习者对待外语阅读的方式正悄然发生转变。相比死记硬背孤立的单词表，越来越多读者选择每天早晨阅读精简的双语新闻。"
+        },
+        {
+          "en": "Educators point out that reading authentic articles helps learners grasp subtle nuances that standard textbooks often miss. When an unfamiliar phrase appears in a real story, the surrounding context acts as a natural memory anchor.",
+          "zh": "教育工作者指出，阅读原汁原味的文章有助于学习者把握传统教材常忽略的细微差别。当陌生短语出现在真实报道中时，上下文语境本身就是天然的记忆锚点。"
+        },
+        {
+          "en": "Interactive features such as instant word lookup and blind translation practice further lower the friction of tackling challenging passages. Learners can test their own Chinese rendering before revealing the reference version.",
+          "zh": "即时划词查询与盲译练习等交互功能，进一步降低了攻克难段时的阻力。学习者可以先尝试自己译成中文，再对照官方参考译文。"
+        },
+        {
+          "en": "Still, language specialists emphasize that technology is only a catalyst. Consistency—spending even fifteen focused minutes a day with quality journalism—remains the decisive factor behind lasting fluency.",
+          "zh": "不过，语言专家强调技术只是催化剂。持之以恒——哪怕每天只花十五分钟专注精读优质新闻——依然是获得持久流利度的决定性因素。"
+        }
+      ]
+    },
+    {
+      "id": "bbc-002",
+      "source": "BBC Learning English",
+      "category": "6 Minute English · 心理学",
+      "level": "B1",
+      "date": "2026-12-01",
+      "readTime": "3 分钟",
+      "title": "Why a Short Walk Outdoors Sparks Better Creative Thinking",
+      "titleZh": "为什么短暂的户外散步能激发更强的创造性思维",
+      "summary": "心理学研究发现，离开屏幕在自然环境中散步，能显著降低大脑的认知负荷并催生新灵感。",
+      "url": "https://www.bbc.co.uk/learningenglish/",
+      "paragraphs": [
+        {
+          "en": "Have you ever struggled with a tricky problem at your desk, only for the answer to pop into your head the moment you step outside? Psychologists say this everyday coincidence is backed by solid brain science.",
+          "zh": "你是否曾坐在书桌前为一个棘手问题苦思冥想，却在走出门的那一刻突然灵光一闪？心理学家表示，这种日常巧合背后有着扎实的脑科学依据。"
+        },
+        {
+          "en": "When we stare at screens for hours, our directed attention gradually wears thin, leading to mental fatigue. Taking a breather in a park or tree-lined street allows the prefrontal cortex to rest and reset.",
+          "zh": "当我们连续数小时盯着屏幕时，定向注意力会逐渐消耗殆尽，导致精神疲劳。去公园或绿树成荫的街道透透气，能让大脑前额叶皮层得到休息和重置。"
+        },
+        {
+          "en": "In a well-known Stanford experiment, participants who walked for just ten minutes produced significantly more original ideas than those who stayed seated. Interestingly, the boost persisted even after they returned indoors.",
+          "zh": "在一项著名的斯坦福实验中，仅仅步行十分钟的参与者所产生的新颖想法明显多于久坐不动的人。有趣的是，这种思维提升在他们回到室内后仍会持续一段时间。"
+        },
+        {
+          "en": "So the next time you hit a brick wall while studying or writing, resist the urge to scroll on your phone. A brisk stroll without headphones might be the simplest upgrade to your daily routine.",
+          "zh": "所以下次学习或写作遇到瓶颈时，忍住刷手机的冲动。不戴耳机快步走上一会儿，或许就是日常效率最简单的升级方式。"
+        }
+      ]
+    },
+    {
+      "id": "grd-003",
+      "source": "The Guardian Style",
+      "category": "进阶外刊 · 城市与环境",
+      "level": "B2-C1",
+      "date": "2026-11-30",
+      "readTime": "4 分钟",
+      "title": "How Pocket Forests Are Cooling Overheated Concrete Cities",
+      "titleZh": "口袋森林如何为过热的混凝土城市降温",
+      "summary": "受日本植物学家宫胁昭启发，全球多座城市正在闲置地块上种植高密度微型原生森林。",
+      "url": "https://www.theguardian.com/environment",
+      "paragraphs": [
+        {
+          "en": "As summer heatwaves grow more intense, urban planners are turning overlooked patches of asphalt into dense miniature woodlands. Often no larger than a tennis court, these pocket forests can grow up to ten times faster than conventional parks.",
+          "zh": "随着夏季热浪愈发猛烈，城市规划者正将不起眼的柏油空地改造成茂密的微型林地。这些口袋森林往往不超过一个网球场大小，生长速度却可达传统公园的十倍。"
+        },
+        {
+          "en": "Inspired by the Japanese botanist Akira Miyawaki, the method relies on planting native species closely together. Competing for sunlight, the saplings shoot upward rapidly and form a self-sustaining canopy within a few years.",
+          "zh": "该方法受日本植物学家宫胁昭启发，核心是将本土树种紧密混种在一起。为了争夺阳光，幼苗会迅速向上拔高，在短短几年内形成自我维持的树冠层。"
+        },
+        {
+          "en": "Beyond providing welcome shade, these tiny ecosystems absorb stormwater runoff and shelter pollinators such as bees and butterflies. Local residents frequently report that nearby streets feel noticeably cooler on sweltering afternoons.",
+          "zh": "除了提供宜人的树荫，这些微型生态系统还能吸收雨水径流，并为蜜蜂和蝴蝶等传粉昆虫提供栖息地。当地居民普遍反映，在酷热的午后，附近街道明显凉爽了许多。"
+        },
+        {
+          "en": "While pocket forests alone cannot solve the global climate crisis, advocates argue they offer an accessible blueprint: tangible environmental action that neighborhoods can plant, nurture, and watch thrive together.",
+          "zh": "尽管仅靠口袋森林无法解决全球气候危机，但倡导者认为它们提供了一种触手可及的蓝图：社区居民可以共同种植、悉心照料并见证其茁壮成长的切实环保行动。"
+        }
+      ]
+    }
+  ]
+}
