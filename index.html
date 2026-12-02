@@ -88,17 +88,20 @@
       color: inherit;
     }
 
-    .key-term {
-      border-bottom: 1.5px dashed var(--highlight-border);
+    .word-token {
       cursor: pointer;
-      border-radius: 3px;
-      padding: 0 2px;
-      transition: background-color 0.15s ease;
+      border-radius: 4px;
+      padding: 0 1px;
+      transition: background-color 0.12s ease;
     }
 
-    .key-term:hover,
-    .key-term:active {
+    .word-token:hover,
+    .word-token.active-word {
       background-color: var(--highlight-bg);
+    }
+
+    .word-token.is-key {
+      border-bottom: 1.5px dashed var(--highlight-border);
     }
 
     .surface-bg { background-color: var(--bg-surface); }
@@ -118,8 +121,11 @@
     ::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 999px; }
 
     #translatePopover {
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.16), 0 2px 8px rgba(0, 0, 0, 0.08);
-      transition: opacity 0.16s ease, transform 0.16s ease;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18), 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    #selectionActionBar {
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
     }
   </style>
 </head>
@@ -224,14 +230,19 @@
       <div class="p-3 border-t border-theme text-xs text-mut flex items-center justify-between">
         <span class="flex items-center gap-1.5" id="engineStatusLabel">
           <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-          在线翻译就绪
+          全词点译 + 划句翻译就绪
         </span>
         <button id="openSettingsBtn" type="button" class="accent-text font-medium hover:underline">翻译引擎设置</button>
       </div>
     </aside>
 
     <!-- Center Reading Canvas -->
-    <main class="flex-1 min-w-0 px-4 sm:px-8 lg:px-12 py-6 sm:py-8">
+    <main class="flex-1 min-w-0 px-4 sm:px-8 lg:px-12 py-6 sm:py-8 pb-24">
+      <div class="max-w-3xl mx-auto mb-4 px-3.5 py-2 rounded-xl accent-soft text-xs flex items-center gap-2">
+        <i data-lucide="hand" class="w-4 h-4 shrink-0"></i>
+        <span><strong>已升级全词查译：</strong>轻点文中<strong>任意英文单词</strong>即可即时翻译；<strong>长按拖选多个词或句子</strong>时，底部会出现悬浮翻译按钮（不与平板系统菜单冲突）。</span>
+      </div>
+
       <!-- Article Container -->
       <article id="articleContainer" class="max-w-3xl mx-auto card-bg border border-theme rounded-2xl p-5 sm:p-9 shadow-sm">
         <!-- Populated by JS -->
@@ -262,8 +273,23 @@
     </aside>
   </div>
 
+  <!-- Tablet-Friendly Bottom Floating Bar when Text is Selected -->
+  <div id="selectionActionBar" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-3.5 py-2.5 rounded-2xl card-bg border border-emerald-600/40 max-w-[calc(100vw-24px)]">
+    <span id="selectionPreviewText" class="text-xs text-sec max-w-[160px] sm:max-w-[260px] truncate font-medium">已选中文本</span>
+    <button id="translateSelectedBtn" type="button" class="px-3.5 py-1.5 rounded-xl accent-bg text-xs font-semibold flex items-center gap-1.5 shrink-0">
+      <i data-lucide="languages" class="w-3.5 h-3.5"></i>
+      <span>翻译选中内容</span>
+    </button>
+    <button id="speakSelectedBtn" type="button" class="p-1.5 rounded-xl subtle-bg text-main shrink-0" title="朗读选中内容">
+      <i data-lucide="volume-2" class="w-4 h-4"></i>
+    </button>
+    <button id="clearSelectionBarBtn" type="button" class="p-1.5 rounded-xl subtle-bg text-mut hover:text-main shrink-0" title="关闭">
+      <i data-lucide="x" class="w-4 h-4"></i>
+    </button>
+  </div>
+
   <!-- Floating Selection Translation Popover -->
-  <div id="translatePopover" class="fixed z-50 hidden w-[340px] max-w-[calc(100vw-24px)] card-bg border border-theme rounded-2xl p-4">
+  <div id="translatePopover" class="fixed z-50 hidden w-[350px] max-w-[calc(100vw-24px)] card-bg border border-theme rounded-2xl p-4">
     <div class="flex items-start justify-between gap-2 mb-2">
       <div class="min-w-0">
         <span id="popoverBadge" class="inline-block px-2 py-0.5 rounded-md accent-soft text-[11px] font-semibold mb-1">划词解析</span>
@@ -280,7 +306,7 @@
       </div>
     </div>
 
-    <div id="popoverTranslation" class="text-sm text-main leading-relaxed py-2 border-y border-theme my-2 whitespace-pre-wrap"></div>
+    <div id="popoverTranslation" class="text-sm text-main leading-relaxed py-2 border-y border-theme my-2 whitespace-pre-wrap max-h-48 overflow-y-auto"></div>
     <p id="popoverNote" class="text-xs text-sec leading-relaxed mb-3 hidden whitespace-pre-wrap"></p>
 
     <div class="flex items-center justify-between gap-2">
@@ -303,7 +329,7 @@
       </div>
 
       <div class="p-5 overflow-y-auto flex-1 space-y-3.5">
-        <p class="text-xs text-sec">除每日自动同步的新闻外，你也可以随时粘贴外刊或练习材料进行划词精读与盲译。</p>
+        <p class="text-xs text-sec">除每日自动同步的新闻外，你也可以随时粘贴外刊或练习材料进行全词点译与盲译。</p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
             <label class="block text-xs font-medium text-sec mb-1" for="customTitleInput">英文标题</label>
@@ -349,8 +375,8 @@
             <label class="flex items-start gap-2.5 p-3 rounded-xl subtle-bg border border-theme cursor-pointer">
               <input type="radio" name="engineMode" value="online" class="mt-0.5 accent-emerald-700" checked />
               <div>
-                <div class="font-medium text-main text-xs">免费在线实时翻译（MyMemory + 离线词典优先）</div>
-                <div class="text-xs text-mut mt-0.5">零配置开箱即用，支持任意每日更新的新闻生词与整句翻译。</div>
+                <div class="font-medium text-main text-xs">免费在线实时翻译（MyMemory + 实时英英音标词典）</div>
+                <div class="text-xs text-mut mt-0.5">零配置开箱即用，支持任意英文单词与整句实时翻译。</div>
               </div>
             </label>
             <label class="flex items-start gap-2.5 p-3 rounded-xl subtle-bg border border-theme cursor-pointer">
@@ -404,10 +430,9 @@
   </div>
 
   <!-- Toast Notification -->
-  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-neutral-900 text-white text-xs font-medium shadow-lg opacity-0 pointer-events-none transition-opacity duration-200"></div>
+  <div id="toast" class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-neutral-900 text-white text-xs font-medium shadow-lg opacity-0 pointer-events-none transition-opacity duration-200"></div>
 
   <script>
-    // Fallback sample articles if data/articles.json is unavailable
     const FALLBACK_ARTICLES = [
       {
         id: "cd-001",
@@ -438,20 +463,16 @@
       "isolated": { phonetic: "/ˈaɪsəleɪtɪd/", pos: "adj.", zh: "孤立的；单独的", note: "isolated word lists 指脱离语境的孤立单词表。" },
       "bite-sized": { phonetic: "/ˈbaɪt saɪzd/", pos: "adj.", zh: "精简的；一口大小的", note: "形容内容短小精悍、易于消化吸收。" },
       "authentic": { phonetic: "/ɔːˈθentɪk/", pos: "adj.", zh: "真实的；原汁原味的", note: "authentic articles 常指外媒原版文章。" },
-      "subtle nuances": { phonetic: "/ˈsʌtl ˈnjuːɑːnsɪz/", pos: "n. phr.", zh: "细微的差别；微妙的语感", note: "写作和翻译高频地道搭配。" },
-      "memory anchor": { phonetic: "/ˈmeməri ˈæŋkə(r)/", pos: "n. phr.", zh: "记忆锚点", note: "比喻帮助大脑牢固记住新信息的关联线索。" },
+      "nuances": { phonetic: "/ˈnjuːɑːnsɪz/", pos: "n.", zh: "细微的差别；微妙的语感", note: "常与 subtle 搭配构成 subtle nuances。" },
       "friction": { phonetic: "/ˈfrɪkʃn/", pos: "n.", zh: "阻力；摩擦", note: "lower the friction 意为降低门槛/减少阻碍。" },
       "catalyst": { phonetic: "/ˈkætəlɪst/", pos: "n.", zh: "催化剂；促进因素", note: "比喻加速变化的人或事物。" },
-      "mental fatigue": { phonetic: "/ˈmentl fəˈtiːɡ/", pos: "n. phr.", zh: "精神疲劳；脑力倦怠", note: "常用于健康与效率类报道。" },
-      "taking a breather": { phonetic: "", pos: "v. phr.", zh: "喘口气；短暂休息", note: "BBC 口语常用表达。" },
-      "hit a brick wall": { phonetic: "", pos: "v. phr.", zh: "遇到瓶颈；碰壁", note: "形象的英文习语，表示事情卡壳。" },
       "self-sustaining": { phonetic: "/ˌself səˈsteɪnɪŋ/", pos: "adj.", zh: "自我维持的；自给自足的", note: "环保与生态报道高频复合形容词。" },
       "tangible": { phonetic: "/ˈtændʒəbl/", pos: "adj.", zh: "切实的；有形的", note: "tangible action 实实在在的行动。" }
     };
 
-    const HIGHLIGHT_TERMS = Object.keys(BUILTIN_DICT).sort((a, b) => b.length - a.length);
     const THEMES = ["paper", "sage", "dark"];
     const THEME_LABELS = { paper: "日间纸感", sage: "护眼浅绿", dark: "夜间深色" };
+    const translationCache = new Map();
 
     const state = {
       articles: [...FALLBACK_ARTICLES],
@@ -469,7 +490,8 @@
       vocab: [],
       practiceInputs: {},
       practiceRevealed: {},
-      currentPopoverData: null
+      currentPopoverData: null,
+      pendingSelection: null // { text, rect, context, pIdx }
     };
 
     function loadSavedState() {
@@ -545,7 +567,7 @@
         }
       } catch (e) {
         state.articles = [...custom, ...FALLBACK_ARTICLES];
-        if (showFeedback) showToast("当前使用本地缓存文章");
+        if (showFeedback) showToast("当前使用本地示例文章");
       }
       renderArticleList();
       renderActiveArticle();
@@ -584,22 +606,14 @@
       }
     }
 
-    function decorateEnglishParagraph(text) {
-      let safe = escapeHtml(text);
-      const placeholders = [];
-      HIGHLIGHT_TERMS.forEach(term => {
-        const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-        const regex = new RegExp(`\\b(${escaped})\\b`, "gi");
-        safe = safe.replace(regex, (match) => {
-          const token = `%%TERM_${placeholders.length}%%`;
-          placeholders.push(`<span class="key-term" data-term="${escapeHtml(term)}">${match}</span>`);
-          return token;
-        });
+    // Wrap EVERY English word in a clickable span so tapping ANY word translates immediately
+    function tokenizeEnglishParagraph(text) {
+      const escaped = escapeHtml(text);
+      return escaped.replace(/([A-Za-z]+(?:[-’'][A-Za-z]+)*)/g, (word) => {
+        const lower = word.toLowerCase();
+        const isKey = Object.prototype.hasOwnProperty.call(BUILTIN_DICT, lower);
+        return `<span class="word-token${isKey ? " is-key" : ""}">${word}</span>`;
       });
-      placeholders.forEach((html, i) => {
-        safe = safe.replace(`%%TERM_${i}%%`, html);
-      });
-      return safe;
     }
 
     function applyTheme() {
@@ -616,7 +630,7 @@
       const text = state.engineMode === "llm"
         ? "AI 大模型精讲已启用"
         : state.engineMode === "online"
-        ? "在线翻译就绪"
+        ? "全词在线翻译就绪"
         : "离线词典模式";
       label.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span>${text}`;
     }
@@ -676,6 +690,7 @@
         el.addEventListener("click", () => {
           state.activeArticleId = el.dataset.articleId;
           hidePopover();
+          hideSelectionBar();
           renderArticleList();
           renderActiveArticle();
           closeMobileDrawers();
@@ -698,7 +713,7 @@
         if (state.mode === "bilingual") {
           extraBlock = `
             <div class="mt-2.5 pl-3.5 border-l-2 border-emerald-600/40 text-sec text-sm sm:text-[15px] leading-relaxed">
-              ${escapeHtml(p.zh || "（本段暂无预设中文译文，可直接长按拖选英文句子即时翻译）")}
+              ${escapeHtml(p.zh || "（本段暂无预设中文译文，点击右侧「译」图标可立即翻译整段）")}
             </div>
           `;
         } else if (state.mode === "practice") {
@@ -714,7 +729,7 @@
               ${isRevealed ? `
                 <div class="p-3 rounded-lg card-bg border border-emerald-600/30 text-sm leading-relaxed">
                   <div class="text-[11px] font-semibold accent-text mb-1">参考译文</div>
-                  <div class="text-main">${escapeHtml(p.zh || "本段暂无预设参考译文，可直接在上方拖选英文句子使用在线/AI 翻译对比。")}</div>
+                  <div class="text-main">${escapeHtml(p.zh || "本段暂无预设参考译文，可点击本段右侧「译」图标即时翻译。")}</div>
                 </div>
               ` : ""}
             </div>
@@ -723,13 +738,18 @@
 
         return `
           <div class="paragraph-block mb-6 last:mb-0" data-p-idx="${idx}">
-            <div class="flex items-start gap-2.5">
-              <p class="en-reading text-main flex-1 leading-[1.82]" style="font-size: ${state.fontSize}px;">
-                ${decorateEnglishParagraph(p.en)}
+            <div class="flex items-start gap-2">
+              <p class="en-reading text-main flex-1 leading-[1.85]" style="font-size: ${state.fontSize}px;">
+                ${tokenizeEnglishParagraph(p.en)}
               </p>
-              <button type="button" data-speak-idx="${idx}" class="speak-para-btn shrink-0 mt-1.5 p-1.5 rounded-lg subtle-bg text-mut hover:text-main" title="朗读本段英文">
-                <i data-lucide="volume-2" class="w-4 h-4"></i>
-              </button>
+              <div class="flex flex-col gap-1.5 shrink-0 mt-1.5">
+                <button type="button" data-speak-idx="${idx}" class="speak-para-btn p-1.5 rounded-lg subtle-bg text-mut hover:text-main" title="朗读本段英文">
+                  <i data-lucide="volume-2" class="w-4 h-4"></i>
+                </button>
+                <button type="button" data-trans-idx="${idx}" class="trans-para-btn p-1.5 rounded-lg subtle-bg text-mut hover:text-main" title="翻译本段英文">
+                  <i data-lucide="languages" class="w-4 h-4"></i>
+                </button>
+              </div>
             </div>
             ${extraBlock}
           </div>
@@ -757,6 +777,7 @@
         </div>
       `;
 
+      // Bind paragraph speak buttons
       container.querySelectorAll(".speak-para-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           const para = article.paragraphs[Number(btn.dataset.speakIdx)];
@@ -764,22 +785,47 @@
         });
       });
 
-      container.querySelectorAll(".key-term").forEach(span => {
-        span.addEventListener("click", (e) => {
+      // Bind paragraph one-tap translate buttons
+      container.querySelectorAll(".trans-para-btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
           e.stopPropagation();
-          const rect = span.getBoundingClientRect();
-          const pBlock = span.closest(".paragraph-block");
-          const pIdx = pBlock ? Number(pBlock.dataset.pIdx) : 0;
-          openTranslationPopover(span.textContent.trim(), rect, article.paragraphs[pIdx]?.en || "", pIdx);
+          const idx = Number(btn.dataset.transIdx);
+          const para = article.paragraphs[idx];
+          if (!para) return;
+          hideSelectionBar();
+          openTranslationPopover(para.en, btn.getBoundingClientRect(), para.en, idx);
         });
       });
 
+      // Event delegation: tap ANY English word in the article to translate immediately
+      const readingBody = document.getElementById("readingBody");
+      readingBody.addEventListener("click", (e) => {
+        const wordEl = e.target.closest(".word-token");
+        if (!wordEl) return;
+
+        // If the user just dragged to select multiple words, let selection bar handle it
+        const sel = window.getSelection();
+        if (sel && !sel.isCollapsed && sel.toString().trim().includes(" ")) {
+          return;
+        }
+
+        e.stopPropagation();
+        document.querySelectorAll(".word-token.active-word").forEach(el => el.classList.remove("active-word"));
+        wordEl.classList.add("active-word");
+
+        const pBlock = wordEl.closest(".paragraph-block");
+        const pIdx = pBlock ? Number(pBlock.dataset.pIdx) : 0;
+        const contextSentence = article.paragraphs[pIdx]?.en || "";
+        hideSelectionBar();
+        openTranslationPopover(wordEl.textContent.trim(), wordEl.getBoundingClientRect(), contextSentence, pIdx);
+      });
+
+      // Bind practice inputs
       container.querySelectorAll(".practice-textarea").forEach(ta => {
         ta.addEventListener("input", () => {
           state.practiceInputs[ta.dataset.practiceKey] = ta.value;
         });
       });
-
       container.querySelectorAll(".reveal-ref-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           const key = btn.dataset.revealKey;
@@ -803,7 +849,7 @@
               <i data-lucide="book-open" class="w-5 h-5"></i>
             </div>
             <p class="text-xs font-medium text-sec mb-1">生词本还是空的</p>
-            <p class="text-xs text-mut leading-relaxed">在文章中长按选中不认识的单词或句子，点击「加入生词本」就会自动保存在这里。</p>
+            <p class="text-xs text-mut leading-relaxed">轻点文中任意单词或长按拖选句子，点击「加入生词本」就会自动保存在这里。</p>
           </div>
         `;
         lucide.createIcons();
@@ -861,20 +907,50 @@
       const words = lower.split(/\s+/);
       const article = state.articles.find(a => a.id === state.activeArticleId);
       const para = article?.paragraphs[pIdx];
-      if (para && para.zh && words.length >= 4) {
+      if (para && para.zh && words.length >= 6) {
+        if (lower.length >= para.en.length * 0.75) {
+          return {
+            type: "整段参考译文",
+            phonetic: "",
+            translation: para.zh.trim(),
+            note: "已直接匹配该段双语参考译文。",
+            engine: "双语语境引擎"
+          };
+        }
         const enSents = para.en.match(/[^.!?]+[.!?]+/g) || [para.en];
         const zhSents = para.zh.match(/[^。！？]+[。！？]+/g) || [para.zh];
-        let matchedIdx = enSents.findIndex(s => s.toLowerCase().includes(lower.slice(0, Math.min(24, lower.length))));
-        if (matchedIdx === -1) matchedIdx = 0;
-        return {
-          type: "双语语境对照",
-          phonetic: "",
-          translation: (zhSents[matchedIdx] || para.zh).trim(),
-          note: "已匹配当前双语新闻参考译文。",
-          engine: "双语语境引擎"
-        };
+        const matchedIdx = enSents.findIndex(s => s.toLowerCase().includes(lower.slice(0, Math.min(24, lower.length))));
+        if (matchedIdx !== -1 && zhSents[matchedIdx]) {
+          return {
+            type: "双语语境对照",
+            phonetic: "",
+            translation: zhSents[matchedIdx].trim(),
+            note: "已匹配当前双语新闻参考译文。",
+            engine: "双语语境引擎"
+          };
+        }
       }
       return null;
+    }
+
+    async function fetchWordPhonetic(word) {
+      try {
+        const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`);
+        if (!res.ok) return null;
+        const data = await res.json();
+        const first = Array.isArray(data) ? data[0] : null;
+        if (!first) return null;
+        const phonetic = first.phonetic || (first.phonetics || []).find(p => p.text)?.text || "";
+        const meaning = first.meanings?.[0];
+        const pos = meaning?.partOfSpeech || "";
+        const def = meaning?.definitions?.[0]?.definition || "";
+        return {
+          phonetic: [phonetic, pos].filter(Boolean).join("  "),
+          enDef: def
+        };
+      } catch (e) {
+        return null;
+      }
     }
 
     async function fetchOnlineTranslation(text) {
@@ -931,72 +1007,89 @@
       const noteEl = document.getElementById("popoverNote");
       const engineEl = document.getElementById("popoverEngineTag");
 
-      srcEl.textContent = selectedText.length > 180 ? selectedText.slice(0, 180) + "…" : selectedText;
-      badgeEl.textContent = selectedText.split(/\s+/).length >= 4 ? "划句翻译" : "划词解析";
+      const cleanText = selectedText.trim();
+      const isSingleWord = /^[A-Za-z-]+$/.test(cleanText);
+
+      srcEl.textContent = cleanText.length > 180 ? cleanText.slice(0, 180) + "…" : cleanText;
+      badgeEl.textContent = isSingleWord ? "点词查译" : "划句翻译";
       phoneticEl.classList.add("hidden");
       noteEl.classList.add("hidden");
-      transEl.textContent = "正在解析翻译…";
+      transEl.textContent = "正在翻译…";
 
       popover.classList.remove("hidden");
-      const popW = Math.min(340, window.innerWidth - 24);
-      const popH = 220;
-      let left = Math.max(12, Math.min(rect.left + rect.width / 2 - popW / 2, window.innerWidth - popW - 12));
-      let top = rect.bottom + 10;
-      if (top + popH > window.innerHeight - 12) top = Math.max(64, rect.top - popH - 10);
+      const popW = Math.min(350, window.innerWidth - 24);
+      const popH = 240;
+      let left = Math.max(12, Math.min((rect?.left ?? window.innerWidth / 2) + ((rect?.width ?? 0) / 2) - popW / 2, window.innerWidth - popW - 12));
+      let top = (rect?.bottom ?? window.innerHeight / 2) + 10;
+      if (top + popH > window.innerHeight - 16) {
+        top = Math.max(64, (rect?.top ?? window.innerHeight / 2) - popH - 10);
+      }
       popover.style.left = `${left}px`;
       popover.style.top = `${top}px`;
 
-      const localHit = lookupLocalTranslation(selectedText, pIdx);
-      let result = localHit;
+      const cacheKey = `${state.engineMode}::${cleanText.toLowerCase()}`;
+      let result = translationCache.get(cacheKey) || null;
 
-      if (state.engineMode === "llm") {
-        try {
-          const llmRes = await fetchLlmTranslation(selectedText, contextSentence);
-          result = {
-            type: selectedText.split(/\s+/).length >= 4 ? "AI 划句精讲" : "AI 划词精讲",
-            phonetic: localHit?.phonetic || "",
-            translation: llmRes.translation,
-            note: llmRes.note,
-            engine: state.llmModel || "自定义 AI"
-          };
-        } catch (e) {
-          if (!result) {
+      if (!result) {
+        const localHit = lookupLocalTranslation(cleanText, pIdx);
+        result = localHit;
+
+        if (state.engineMode === "llm") {
+          try {
+            const llmRes = await fetchLlmTranslation(cleanText, contextSentence);
             result = {
-              type: "AI 请求失败",
+              type: isSingleWord ? "AI 单词精讲" : "AI 划句精讲",
+              phonetic: localHit?.phonetic || "",
+              translation: llmRes.translation,
+              note: llmRes.note,
+              engine: state.llmModel || "自定义 AI"
+            };
+          } catch (e) {
+            if (!result) {
+              result = {
+                type: "AI 请求失败",
+                phonetic: "",
+                translation: `大模型接口调用失败（${e.message}），请检查设置。`,
+                note: "可在左下角「翻译引擎设置」切回免费在线翻译。",
+                engine: "错误回退"
+              };
+            }
+          }
+        } else if (state.engineMode === "online" && !localHit) {
+          try {
+            const [onlineZh, dictInfo] = await Promise.all([
+              fetchOnlineTranslation(cleanText),
+              isSingleWord ? fetchWordPhonetic(cleanText.toLowerCase()) : Promise.resolve(null)
+            ]);
+            result = {
+              type: isSingleWord ? "在线单词释义" : "在线划句翻译",
+              phonetic: dictInfo?.phonetic || "",
+              translation: onlineZh,
+              note: dictInfo?.enDef ? `英英释义：${dictInfo.enDef}` : "由 MyMemory 在线接口实时翻译。",
+              engine: "MyMemory 在线"
+            };
+          } catch (e) {
+            result = {
+              type: "网络提示",
               phonetic: "",
-              translation: `大模型接口调用失败（${e.message}），请检查 API Key 或跨域配置。`,
-              note: "你可以在「翻译引擎设置」中暂时切回「免费在线实时翻译」。",
-              engine: "错误回退"
+              translation: "在线翻译接口暂时无法连接，请检查平板网络或在「翻译引擎设置」中配置国内可直连的大模型（如 DeepSeek / 通义千问）。",
+              note: "",
+              engine: "离线回退"
             };
           }
-        }
-      } else if (state.engineMode === "online" && !localHit) {
-        try {
-          const onlineZh = await fetchOnlineTranslation(selectedText);
+        } else if (!result) {
           result = {
-            type: selectedText.split(/\s+/).length >= 4 ? "在线划句翻译" : "在线划词翻译",
+            type: "未收录词条",
             phonetic: "",
-            translation: onlineZh,
-            note: "由 MyMemory 免费接口实时翻译。",
-            engine: "MyMemory 在线"
-          };
-        } catch (e) {
-          result = {
-            type: "离线提示",
-            phonetic: "",
-            translation: "当前网络无法连接在线翻译接口，请联网后重试。",
+            translation: "当前为纯离线模式且内置词典未收录该词，请在左下角「翻译引擎设置」中切换为「免费在线实时翻译」或「自定义 AI 大模型」。",
             note: "",
-            engine: "离线模式"
+            engine: "离线词典"
           };
         }
-      } else if (!result) {
-        result = {
-          type: "未收录词条",
-          phonetic: "",
-          translation: "离线词典未收录该词，请切回「免费在线实时翻译」或「自定义 AI 大模型」。",
-          note: "",
-          engine: "离线词典"
-        };
+
+        if (result && result.engine !== "网络提示" && result.engine !== "错误回退") {
+          translationCache.set(cacheKey, result);
+        }
       }
 
       badgeEl.textContent = result.type;
@@ -1012,7 +1105,7 @@
       engineEl.textContent = result.engine;
 
       state.currentPopoverData = {
-        text: selectedText.trim(),
+        text: cleanText,
         translation: result.translation,
         context: contextSentence
       };
@@ -1021,29 +1114,59 @@
 
     function hidePopover() {
       document.getElementById("translatePopover").classList.add("hidden");
+      document.querySelectorAll(".word-token.active-word").forEach(el => el.classList.remove("active-word"));
     }
 
-    let selectionTimer = null;
-    function handleTextSelection() {
-      clearTimeout(selectionTimer);
-      selectionTimer = setTimeout(() => {
+    function showSelectionBar(selData) {
+      state.pendingSelection = selData;
+      const bar = document.getElementById("selectionActionBar");
+      const preview = document.getElementById("selectionPreviewText");
+      const wordCount = selData.text.split(/\s+/).length;
+      preview.textContent = wordCount > 1 ? `已选 ${wordCount} 词：${selData.text}` : selData.text;
+      bar.classList.remove("hidden");
+      bar.classList.add("flex");
+      lucide.createIcons();
+    }
+
+    function hideSelectionBar() {
+      state.pendingSelection = null;
+      const bar = document.getElementById("selectionActionBar");
+      bar.classList.add("hidden");
+      bar.classList.remove("flex");
+    }
+
+    // Reliable cross-device selection watcher (fixes Android/HarmonyOS long-press drag!)
+    let selectionDebounce = null;
+    function onSelectionChanged() {
+      clearTimeout(selectionDebounce);
+      selectionDebounce = setTimeout(() => {
         const sel = window.getSelection();
-        if (!sel || sel.isCollapsed) return;
-        const text = sel.toString().trim();
-        if (text.length < 2) return;
+        if (!sel || sel.isCollapsed) {
+          hideSelectionBar();
+          return;
+        }
+        const text = sel.toString().trim().replace(/\s+/g, " ");
+        if (text.length < 2) {
+          hideSelectionBar();
+          return;
+        }
 
         const readingBody = document.getElementById("readingBody");
-        if (!readingBody || !readingBody.contains(sel.anchorNode)) return;
+        if (!readingBody || !readingBody.contains(sel.anchorNode)) {
+          hideSelectionBar();
+          return;
+        }
 
-        const rect = sel.getRangeAt(0).getBoundingClientRect();
-        if (!rect || (rect.width === 0 && rect.height === 0)) return;
-
+        const range = sel.getRangeAt(0);
+        const rect = range.getBoundingClientRect();
         const anchorEl = sel.anchorNode.nodeType === 3 ? sel.anchorNode.parentElement : sel.anchorNode;
         const pBlock = anchorEl?.closest(".paragraph-block");
         const pIdx = pBlock ? Number(pBlock.dataset.pIdx) : 0;
         const article = state.articles.find(a => a.id === state.activeArticleId);
-        openTranslationPopover(text, rect, article?.paragraphs[pIdx]?.en || "", pIdx);
-      }, 180);
+        const contextSentence = article?.paragraphs[pIdx]?.en || "";
+
+        showSelectionBar({ text, rect, context: contextSentence, pIdx });
+      }, 280);
     }
 
     function closeMobileDrawers() {
@@ -1111,6 +1234,25 @@
       document.getElementById("closeVocabBtn").addEventListener("click", closeMobileDrawers);
       document.getElementById("drawerBackdrop").addEventListener("click", closeMobileDrawers);
 
+      // Selection bar buttons
+      document.getElementById("translateSelectedBtn").addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (!state.pendingSelection) return;
+        const { text, rect, context, pIdx } = state.pendingSelection;
+        hideSelectionBar();
+        try { window.getSelection()?.removeAllRanges(); } catch (err) {}
+        openTranslationPopover(text, rect, context, pIdx);
+      });
+      document.getElementById("speakSelectedBtn").addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (state.pendingSelection?.text) speakEnglish(state.pendingSelection.text);
+      });
+      document.getElementById("clearSelectionBarBtn").addEventListener("click", () => {
+        hideSelectionBar();
+        try { window.getSelection()?.removeAllRanges(); } catch (err) {}
+      });
+
+      // Popover actions
       document.getElementById("popoverCloseBtn").addEventListener("click", hidePopover);
       document.getElementById("popoverSpeakBtn").addEventListener("click", () => {
         if (state.currentPopoverData?.text) speakEnglish(state.currentPopoverData.text);
@@ -1132,11 +1274,12 @@
         showToast("已加入生词本");
       });
 
-      document.addEventListener("mouseup", handleTextSelection);
-      document.addEventListener("touchend", handleTextSelection);
+      // Selection change works reliably on Android/HarmonyOS tablets & desktop
+      document.addEventListener("selectionchange", onSelectionChanged);
       document.addEventListener("mousedown", (e) => {
         const pop = document.getElementById("translatePopover");
-        if (!pop.classList.contains("hidden") && !pop.contains(e.target) && !e.target.closest(".key-term")) {
+        const bar = document.getElementById("selectionActionBar");
+        if (!pop.classList.contains("hidden") && !pop.contains(e.target) && !bar.contains(e.target) && !e.target.closest(".word-token") && !e.target.closest(".trans-para-btn")) {
           hidePopover();
         }
       });
@@ -1256,14 +1399,12 @@
       document.body.removeChild(ta);
     }
 
-    // Register Service Worker for installable PWA
     if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
       window.addEventListener("load", () => {
         navigator.serviceWorker.register("./sw.js").catch(() => {});
       });
     }
 
-    // Boot
     loadSavedState();
     applyTheme();
     renderEngineStatus();
