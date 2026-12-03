@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-02 18:05 UTC",
+  "updatedAt": "2026-12-03 22:02 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,103 @@
       ]
     },
     {
+      "id": "bbc-4ca16ea3",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-03",
+      "readTime": "2 分钟",
+      "title": "Children still being left behind because of where they live, Ofsted warns",
+      "titleZh": "",
+      "summary": "The gap between how well disadvantaged pupils perform at school compared to their peers remains",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2jem2x7vo?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "The gap between how well disadvantaged pupils perform at school compared to their peers remains \"stubbornly\" high in England, despite record spending to address it, Ofsted's annual report has said.",
+          "zh": ""
+        },
+        {
+          "en": "Chief inspector Sir Martyn Oliver warned of regional inequalities and a \"crisis\" of children not engaging with their education.",
+          "zh": ""
+        },
+        {
+          "en": "But the report said there were also reasons to be \"optimistic\", with examples in every region of children receiving the \"right support at the right time\".",
+          "zh": ""
+        },
+        {
+          "en": "It comes after the government announced plans to overhaul the school curriculum in England, and welcomed former minister Alan Milburn's proposals to address the number of young people out of work, education or training.",
+          "zh": ""
+        },
+        {
+          "en": "Ofsted, which oversees education, childcare and children's social care services in England, implemented a new report card system of inspections in November 2025, following the death of head teacher Ruth Perry .",
+          "zh": ""
+        },
+        {
+          "en": "Under that system, schools are rated across several areas of school life using new grades which range from \"exceptional\" to \"urgent improvement\", while marking safeguarding separately as either \"met\" or \"not met\".",
+          "zh": ""
+        },
+        {
+          "en": "But Ofsted has faced criticism over that new system too, with head teachers' unions calling for graded inspections to be halted and threatening strike action over their concerns about its impact on the welfare and morale of staff.",
+          "zh": ""
+        },
+        {
+          "en": "In Thursday's annual report, which covers up to 31 August this year, the inspectorate set out regional inequalities, a crisis in engagement with education, and illegal and unsafe schools and children's homes as three major challenges to address.",
+          "zh": ""
+        }
+      ]
+    },
+    {
+      "id": "bbc-c91c560d",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-03",
+      "readTime": "2 分钟",
+      "title": "Parents of baby who died in nursery say CCTV pilot is 'leap forward'",
+      "titleZh": "",
+      "summary": "The parents of a baby who died at a nursery have called plans to trial CCTV in places infants a",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "The parents of a baby who died at a nursery have called plans to trial CCTV in places infants are cared for in England a \"leap forward\", saying their daughter would \"still be here\" if it had been in place.",
+          "zh": ""
+        },
+        {
+          "en": "John and Katie Meehan, whose nine-month-old daughter Genevieve died at Tiny Toes nursery in Stockport in 2022, have campaigned for cameras to be mandatory.",
+          "zh": ""
+        },
+        {
+          "en": "A government pilot, backed by more than Â£570,000, will assess nurseries already using CCTV before testing it in up to 90 early years settings from September 2027.",
+          "zh": ""
+        },
+        {
+          "en": "Ministers say more evidence is needed before making CCTV compulsory in all nurseries, while the National Day Nurseries Association (NDNA) welcomed the pilot but said its use should remain optional.",
+          "zh": ""
+        },
+        {
+          "en": "Genevieve was nine months old when she died at a nursery in Stockport, Greater Manchester",
+          "zh": ""
+        },
+        {
+          "en": "The association also warned that without additional government funding, the cost of introducing new safeguards could be passed on to parents.",
+          "zh": ""
+        },
+        {
+          "en": "Speaking on BBC Radio 4's Today programme, John Meehan said it was important that CCTV footage was actively reviewed by Ofsted as part of its nursery inspections.",
+          "zh": ""
+        },
+        {
+          "en": "\"Its not just the cameras themselves. It's Ofsted having the ability to review them, the management team of nurseries using them effectively,\" he said.",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-65b14855",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "readTime": "2 分钟",
       "title": "Badenoch brands school plans 'evil' in angry clash with PM",
       "titleZh": "",
