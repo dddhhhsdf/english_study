@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04 11:28 UTC",
+  "updatedAt": "2026-12-05 04:10 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,57 @@
       ]
     },
     {
+      "id": "bbc-53b94be9",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-05",
+      "readTime": "2 分钟",
+      "title": "Government backs proposed law extending compulsory sex education to 18",
+      "titleZh": "",
+      "summary": "Labour MP Alistair Strathern and Georgia Harrison",
+      "url": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "Labour MP Alistair Strathern and Georgia Harrison",
+          "zh": ""
+        },
+        {
+          "en": "The government has backed a proposed law to extend compulsory relationships and sex education (RSE) up to the age of 18 in England.",
+          "zh": ""
+        },
+        {
+          "en": "Education Minister Josh MacAlister said the change would be an \"important step\" towards ensuring \"every young person can recognise harmful behaviour and build healthy relationships\".",
+          "zh": ""
+        },
+        {
+          "en": "Relationships education is compulsory for all primary school children and RSE is mandatory for all students at secondary schools, meaning the obligation to provide it largely ends at 16.",
+          "zh": ""
+        },
+        {
+          "en": "But further education colleges and sixth forms are not currently required to provide it - something the government wants to change.",
+          "zh": ""
+        },
+        {
+          "en": "MacAlister offered the government's support to Labour MP Alistair Strathern's bill, which would legally require all further education providers to teach RSE to under-18s.",
+          "zh": ""
+        },
+        {
+          "en": "Strathern's bill follows a petition by the survivor-led campaign group Make it Mandatory, which called for RSE to be mandated up to age 18.",
+          "zh": ""
+        },
+        {
+          "en": "TV celebrity and \"revenge porn\" victim Georgia Harrison had urged MPs to support the draft law and joined Strathern at a protest outside Parliament last month .",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-4ca16ea3",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "readTime": "2 分钟",
       "title": "Children still being left behind because of where they live, Ofsted warns",
       "titleZh": "",
@@ -144,7 +190,7 @@
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "readTime": "2 分钟",
       "title": "Parents of baby who died in nursery say CCTV pilot is 'leap forward'",
       "titleZh": "",
