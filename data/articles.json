@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08 08:04 UTC",
+  "updatedAt": "2026-12-09 07:33 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -90,6 +90,144 @@
         {
           "en": "Since the start of this year, the company has exported 4.07 million balls for training and games, including those used in the UEFA European Championship, Copa America, and the Paris Olympics. 今年以来，这家公司已出口欧洲杯、美洲杯、奥运会等赛事用球及训练用球407万个。",
           "zh": "\"This type of football is equipped with a chip capable of making 500 identifications per second to assist in determining a handball or offside instances,\" said Zhou Hongda, general manager of the company, adding that it produces ball bladders made from recycled and bio-based materials. 顶碁运动用品（淮安）有限公司总经理周宏达表示：“这款足球植入了芯片，1秒内能做500次识别动作，通过实时数据辅助判断是否手球、越位等。” 他介绍，该公司的足球内胆用回收材料、生物基材料制成。"
+        }
+      ]
+    },
+    {
+      "id": "bbc-ba5ba49d",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-09",
+      "readTime": "2 分钟",
+      "title": "More universities at risk of going bust, report says",
+      "titleZh": "",
+      "summary": "The number of universities at risk of going bust in England has doubled in two years and studen",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "The number of universities at risk of going bust in England has doubled in two years and students could be left with debt and no qualifications, a new report says.",
+          "zh": ""
+        },
+        {
+          "en": "The National Audit Office (NAO) says 44,000 students are at institutions that could fold within a year.",
+          "zh": ""
+        },
+        {
+          "en": "It says the government must develop clear plans for responding to a university collapse, including letting students finish their courses there or elsewhere.",
+          "zh": ""
+        },
+        {
+          "en": "The Department for Education (DfE) said it had \"taken action to put the sector on a secure financial footing\", including by raising tuition fees.",
+          "zh": ""
+        },
+        {
+          "en": "The NAO, the UK's independent public spending watchdog, said 73 higher education institutions - about 26% of the total - were \"at risk of market exit in the short to medium term\" last month. That is up from 30 providers (11%) two years ago.",
+          "zh": ""
+        },
+        {
+          "en": "Of those 73 institutions, 15 are thought to be at risk of going under in the next 12 months. All 15 were accepting new applicants at the start of this academic year.",
+          "zh": ""
+        },
+        {
+          "en": "The Office for Students (OfS) identifies universities at risk but does not name them publicly because it could \"increase the risk of failure\".",
+          "zh": ""
+        },
+        {
+          "en": "However, Lewis Wilson, vice president of the National Union of Students in England, said universities should be transparent about their financial situation and the implications it might have for students.",
+          "zh": ""
+        }
+      ]
+    },
+    {
+      "id": "bbc-cad54403",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-09",
+      "readTime": "2 分钟",
+      "title": "AI revision adverts aimed at students banned after making misleading claims",
+      "titleZh": "",
+      "summary": "The Advertising Standards Authority says influencers made misleading claims about exam results",
+      "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "The Advertising Standards Authority says influencers made misleading claims about exam results",
+          "zh": ""
+        },
+        {
+          "en": "A series of adverts on social media for AI revision tools have been banned by the Advertising Standards Authority (ASA).",
+          "zh": ""
+        },
+        {
+          "en": "In a ruling published on Wednesday, the watchdog says TikTok influencers made misleading claims about exam results, including promises of going from a grade 4 to a grade 9 in GCSE chemistry in one night.",
+          "zh": ""
+        },
+        {
+          "en": "The ASA said the adverts could give students unrealistic expectations about what these tools could help them achieve.",
+          "zh": ""
+        },
+        {
+          "en": "Two of the companies promoted in the videos responded to the ruling by agreeing to follow the ASA's advertising code in future, and to inform content creators to clearly label promotional content as advertising.",
+          "zh": ""
+        },
+        {
+          "en": "The three companies highlighted by the ASA's ruling are different revision programmes that use AI to produce learning content.",
+          "zh": ""
+        },
+        {
+          "en": "A growing community on TikTok called StudyTok is where content creators post exam and revision tips. Sometimes this may include advertising content.",
+          "zh": ""
+        },
+        {
+          "en": "The watchdog says the adverts it is banning featured young influencers promoting AI revision tools for GCSE and A-level students.",
+          "zh": ""
+        }
+      ]
+    },
+    {
+      "id": "bbc-3b082215",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-09",
+      "readTime": "2 分钟",
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "titleZh": "",
+      "summary": "Mindless drivel or useful tool? How social media impacts UK students' lives",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "Mindless drivel or useful tool? How social media impacts UK students' lives",
+          "zh": ""
+        },
+        {
+          "en": "Forcing under-16s off social media will act as an \"emergency brake\" on the online harms they currently face, the culture secretary has said.",
+          "zh": ""
+        },
+        {
+          "en": "Lisa Nandy made the comments in Parliament following the announcement that children will be banned from numerous popular platforms from Wednesday 26 May.",
+          "zh": ""
+        },
+        {
+          "en": "Nandy directed part of her comments towards the bereaved parents who have been campaigning for a ban for many years and were watching from the public gallery, saying: \"Today's announcement is for your children and for you\".",
+          "zh": ""
+        },
+        {
+          "en": "The government estimates around 200 services in total, including TikTok, YouTube and Instagram, could meet its criteria and become unavailable to children.",
+          "zh": ""
+        },
+        {
+          "en": "Seven key questions about the UK's social media ban for under-16s",
+          "zh": ""
+        },
+        {
+          "en": "The move follows growing concern about the risks children face online, including from addictive features such as infinite scrolling. Similar bans have already been introduced elsewhere, including Australia.",
+          "zh": ""
+        },
+        {
+          "en": "The full and final list of services affected will be published by regulator Ofcom in May but it is also expected to include platforms such as X, Facebook, Snapchat, Reddit, Discord, Twitch, Pinterest and Threads.",
+          "zh": ""
         }
       ]
     },
