@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09 07:33 UTC",
+  "updatedAt": "2026-12-10 11:11 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,57 @@
       ]
     },
     {
+      "id": "bbc-956e4ce9",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-10",
+      "readTime": "2 分钟",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "titleZh": "",
+      "summary": "Ofcom's director for online social media restrictions says it is not \"shying away from a fight\"",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "Ofcom's director for online social media restrictions says it is not \"shying away from a fight\" with big tech over the UK's impending social media ban.",
+          "zh": ""
+        },
+        {
+          "en": "Andrew Breeze told Radio 4's Today programme the regulator will be \"prudent\" as it lays out draft guidance for sites to ensure under-16s do not access them from 26 May.",
+          "zh": ""
+        },
+        {
+          "en": "It confirms four methods Ofcom says would be \"highly effective\" at gauging people's ages, including matching photo ID and banking checks.",
+          "zh": ""
+        },
+        {
+          "en": "\"What we're saying to companies today is get ready, prepare for that deadline, and if you're not in compliance by May next year, then you'll face the consequences,\" he said.",
+          "zh": ""
+        },
+        {
+          "en": "Seven key questions about the UK's social media ban for under-16s",
+          "zh": ""
+        },
+        {
+          "en": "The Department for Culture, Media and Sport (DCMS) has previously said it expects YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest and Threads to be included in the ban.",
+          "zh": ""
+        },
+        {
+          "en": "The penalties for non-compliance for companies providing social media services will be the same as those for the Online Safety Act.",
+          "zh": ""
+        },
+        {
+          "en": "This includes fines of up to Â£18m or 10% of global revenue - whichever is higher - and the ultimate power to block a site altogether in the UK.",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-ba5ba49d",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "readTime": "2 分钟",
       "title": "More universities at risk of going bust, report says",
       "titleZh": "",
@@ -144,7 +190,7 @@
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "readTime": "2 分钟",
       "title": "AI revision adverts aimed at students banned after making misleading claims",
       "titleZh": "",
