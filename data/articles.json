@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-15 16:35 UTC",
+  "updatedAt": "2026-12-16 10:08 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,57 @@
       ]
     },
     {
+      "id": "bbc-2a13203f",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-16",
+      "readTime": "2 分钟",
+      "title": "Ofsted chief says it must inspect schools 'without fear or favour' after criticism",
+      "titleZh": "",
+      "summary": "Ofsted should inspect schools \"without fear or favour\" to protect children's interests, chief i",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3kdgj7rl8o?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "Ofsted should inspect schools \"without fear or favour\" to protect children's interests, chief inspector Sir Martyn Oliver has told MPs, after its new system was criticised by head teachers.",
+          "zh": ""
+        },
+        {
+          "en": "Sir Martyn faced questions a week after extra changes were announced to the school \"report card\" inspections of England's schools.",
+          "zh": ""
+        },
+        {
+          "en": "The education committee heard parents were faced with choosing schools based on both the old, single-word judgements and the new system introduced in November 2025.",
+          "zh": ""
+        },
+        {
+          "en": "The National Association of Head Teachers union said the inspectorate needed to rebuild trust after showing \"reckless disregard\" for school leaders' wellbeing over the last year.",
+          "zh": ""
+        },
+        {
+          "en": "Tuesday's hearing has come at a crucial moment for Sir Martyn, after a bruising few months in which the new inspection system lost the confidence of both head teachers' unions in England .",
+          "zh": ""
+        },
+        {
+          "en": "It had replaced the system scoring schools with one overall grade, such as \"good\", with report cards grading different aspects of a school, including achievement, behaviour and leadership, from \"exceptional\" down to needing \"urgent improvement\".",
+          "zh": ""
+        },
+        {
+          "en": "Sir Martyn told MPs the new system was more nuanced and complex.",
+          "zh": ""
+        },
+        {
+          "en": "Sir Martyn had his regular appearance at the education committee a week after changes to inspections were announced",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-956e4ce9",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "readTime": "2 分钟",
       "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
       "titleZh": "",
@@ -144,7 +190,7 @@
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "readTime": "2 分钟",
       "title": "More universities at risk of going bust, report says",
       "titleZh": "",
@@ -748,36 +794,6 @@
         {
           "en": "So the next time you hit a brick wall while studying or writing, resist the urge to scroll on your phone. A brisk stroll without headphones might be the simplest upgrade to your daily routine.",
           "zh": "所以下次学习或写作遇到瓶颈时，忍住刷手机的冲动。不戴耳机快步走上一会儿，或许就是日常效率最简单的升级方式。"
-        }
-      ]
-    },
-    {
-      "id": "grd-003",
-      "source": "The Guardian Style",
-      "category": "进阶外刊 · 城市与环境",
-      "level": "B2-C1",
-      "date": "2026-11-30",
-      "readTime": "4 分钟",
-      "title": "How Pocket Forests Are Cooling Overheated Concrete Cities",
-      "titleZh": "口袋森林如何为过热的混凝土城市降温",
-      "summary": "受日本植物学家宫胁昭启发，全球多座城市正在闲置地块上种植高密度微型原生森林。",
-      "url": "https://www.theguardian.com/environment",
-      "paragraphs": [
-        {
-          "en": "As summer heatwaves grow more intense, urban planners are turning overlooked patches of asphalt into dense miniature woodlands. Often no larger than a tennis court, these pocket forests can grow up to ten times faster than conventional parks.",
-          "zh": "随着夏季热浪愈发猛烈，城市规划者正将不起眼的柏油空地改造成茂密的微型林地。这些口袋森林往往不超过一个网球场大小，生长速度却可达传统公园的十倍。"
-        },
-        {
-          "en": "Inspired by the Japanese botanist Akira Miyawaki, the method relies on planting native species closely together. Competing for sunlight, the saplings shoot upward rapidly and form a self-sustaining canopy within a few years.",
-          "zh": "该方法受日本植物学家宫胁昭启发，核心是将本土树种紧密混种在一起。为了争夺阳光，幼苗会迅速向上拔高，在短短几年内形成自我维持的树冠层。"
-        },
-        {
-          "en": "Beyond providing welcome shade, these tiny ecosystems absorb stormwater runoff and shelter pollinators such as bees and butterflies. Local residents frequently report that nearby streets feel noticeably cooler on sweltering afternoons.",
-          "zh": "除了提供宜人的树荫，这些微型生态系统还能吸收雨水径流，并为蜜蜂和蝴蝶等传粉昆虫提供栖息地。当地居民普遍反映，在酷热的午后，附近街道明显凉爽了许多。"
-        },
-        {
-          "en": "While pocket forests alone cannot solve the global climate crisis, advocates argue they offer an accessible blueprint: tangible environmental action that neighborhoods can plant, nurture, and watch thrive together.",
-          "zh": "尽管仅靠口袋森林无法解决全球气候危机，但倡导者认为它们提供了一种触手可及的蓝图：社区居民可以共同种植、悉心照料并见证其茁壮成长的切实环保行动。"
         }
       ]
     }
