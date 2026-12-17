@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16 10:08 UTC",
+  "updatedAt": "2026-12-17 03:07 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,57 @@
       ]
     },
     {
+      "id": "bbc-ce7de231",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-17",
+      "readTime": "2 分钟",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "titleZh": "",
+      "summary": "Teens will be told to take screen breaks on Instagram and Facebook, and parents will be able to",
+      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "Teens will be told to take screen breaks on Instagram and Facebook, and parents will be able to partly control their feeds, in new settings introduced by Meta in the US on Wednesday.",
+          "zh": ""
+        },
+        {
+          "en": "In addition to new reminders to stop scrolling, parents can now require their child's social media feed shows posts in chronological order, rather than having it determined by an algorithm.",
+          "zh": ""
+        },
+        {
+          "en": "The changes make up the first phrase of measures aimed at curbing teen use of Meta's platforms as part of a historic $18bn (Â£13.3bn) settlement reached with most US states in August.",
+          "zh": ""
+        },
+        {
+          "en": "Under the agreement, the company has until February to implement default daily time limits for young users.",
+          "zh": ""
+        },
+        {
+          "en": "Meta is also set to introduce night-time and school restrictions for teen users in the coming months.",
+          "zh": ""
+        },
+        {
+          "en": "For months, the social media giant has been engaged in a public campaign to convince competitors TikTok, YouTube and Snapchat to implement similar time limits.",
+          "zh": ""
+        },
+        {
+          "en": "This has even included purchasing advertisements aimed at pressuring other social media companies to follow suit.",
+          "zh": ""
+        },
+        {
+          "en": "\"While us agreeing to roll out these protections on our own apps is a good step for teen safety, what we really need is for our peer companies to adopt the same protections,\" said Ethan Davis, Vice President and Deputy General Counsel, in an interview with the BBC.",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-2a13203f",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "readTime": "2 分钟",
       "title": "Ofsted chief says it must inspect schools 'without fear or favour' after criticism",
       "titleZh": "",
@@ -144,7 +190,7 @@
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "readTime": "2 分钟",
       "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
       "titleZh": "",
@@ -764,36 +810,6 @@
         {
           "en": "Still, language specialists emphasize that technology is only a catalyst. Consistency—spending even fifteen focused minutes a day with quality journalism—remains the decisive factor behind lasting fluency.",
           "zh": "不过，语言专家强调技术只是催化剂。持之以恒——哪怕每天只花十五分钟专注精读优质新闻——依然是获得持久流利度的决定性因素。"
-        }
-      ]
-    },
-    {
-      "id": "bbc-002",
-      "source": "BBC Learning English",
-      "category": "6 Minute English · 心理学",
-      "level": "B1",
-      "date": "2026-12-01",
-      "readTime": "3 分钟",
-      "title": "Why a Short Walk Outdoors Sparks Better Creative Thinking",
-      "titleZh": "为什么短暂的户外散步能激发更强的创造性思维",
-      "summary": "心理学研究发现，离开屏幕在自然环境中散步，能显著降低大脑的认知负荷并催生新灵感。",
-      "url": "https://www.bbc.co.uk/learningenglish/",
-      "paragraphs": [
-        {
-          "en": "Have you ever struggled with a tricky problem at your desk, only for the answer to pop into your head the moment you step outside? Psychologists say this everyday coincidence is backed by solid brain science.",
-          "zh": "你是否曾坐在书桌前为一个棘手问题苦思冥想，却在走出门的那一刻突然灵光一闪？心理学家表示，这种日常巧合背后有着扎实的脑科学依据。"
-        },
-        {
-          "en": "When we stare at screens for hours, our directed attention gradually wears thin, leading to mental fatigue. Taking a breather in a park or tree-lined street allows the prefrontal cortex to rest and reset.",
-          "zh": "当我们连续数小时盯着屏幕时，定向注意力会逐渐消耗殆尽，导致精神疲劳。去公园或绿树成荫的街道透透气，能让大脑前额叶皮层得到休息和重置。"
-        },
-        {
-          "en": "In a well-known Stanford experiment, participants who walked for just ten minutes produced significantly more original ideas than those who stayed seated. Interestingly, the boost persisted even after they returned indoors.",
-          "zh": "在一项著名的斯坦福实验中，仅仅步行十分钟的参与者所产生的新颖想法明显多于久坐不动的人。有趣的是，这种思维提升在他们回到室内后仍会持续一段时间。"
-        },
-        {
-          "en": "So the next time you hit a brick wall while studying or writing, resist the urge to scroll on your phone. A brisk stroll without headphones might be the simplest upgrade to your daily routine.",
-          "zh": "所以下次学习或写作遇到瓶颈时，忍住刷手机的冲动。不戴耳机快步走上一会儿，或许就是日常效率最简单的升级方式。"
         }
       ]
     }
