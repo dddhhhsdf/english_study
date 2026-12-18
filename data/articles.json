@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-17 03:07 UTC",
+  "updatedAt": "2026-12-18 02:00 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,57 @@
       ]
     },
     {
+      "id": "bbc-be523422",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-18",
+      "readTime": "2 分钟",
+      "title": "TikTok fined â¬1.9bn and told to stop 'addictive features'",
+      "titleZh": "",
+      "summary": "TikTok has been fined â¬1.91bn (Â£1.6bn) and told to remove \"addictive features\" such as infin",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "TikTok has been fined â¬1.91bn (Â£1.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU).",
+          "zh": ""
+        },
+        {
+          "en": "In handing down its biggest fine to date under its laws regulating tech companies, European Commission said the Chinese-owned company had failed to address risks relating to the harm of users.",
+          "zh": ""
+        },
+        {
+          "en": "Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\".",
+          "zh": ""
+        },
+        {
+          "en": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+          "zh": ""
+        },
+        {
+          "en": "A TikTok spokesperson told the BBC that the Commission \"chose to disregard\" proposals it had put forward, adding the decision was not based on \"objective evidence\".",
+          "zh": ""
+        },
+        {
+          "en": "In a post on its website , external , it called it \"a political decision to walk away without meaningful engagement on our proposals, despite publicly stating they would carefully review them only last week\".",
+          "zh": ""
+        },
+        {
+          "en": "The platform, which has 189 million users in the EU, said the fine should not have been imposed.",
+          "zh": ""
+        },
+        {
+          "en": "But the Commission said TikTok failed to put in measures mitigating risks related to addictive design.",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-ce7de231",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "readTime": "2 分钟",
       "title": "Meta launches changes for teens in US following $18bn settlement",
       "titleZh": "",
@@ -144,7 +190,7 @@
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "readTime": "2 分钟",
       "title": "Ofsted chief says it must inspect schools 'without fear or favour' after criticism",
       "titleZh": "",
@@ -780,36 +826,6 @@
         {
           "en": "The changes go significantly further than proposals from a review carried out last year for the government.",
           "zh": ""
-        }
-      ]
-    },
-    {
-      "id": "cd-001",
-      "source": "China Daily",
-      "category": "双语新闻 · 科技与教育",
-      "level": "B1-B2",
-      "date": "2026-12-01",
-      "readTime": "4 分钟",
-      "title": "AI Study Tools Reshape How Students Build Reading Habits",
-      "titleZh": "人工智能学习工具正在重塑学生的阅读习惯",
-      "summary": "越来越多的学习者借助轻量化双语阅读工具，在真实新闻语境中积累词汇与地道表达。",
-      "url": "https://language.chinadaily.com.cn/news_bilingual/",
-      "paragraphs": [
-        {
-          "en": "Across universities and self-study communities, a quiet shift is underway in how learners approach foreign-language reading. Rather than memorizing isolated word lists, more readers are turning to bite-sized bilingual news every morning.",
-          "zh": "在高校和自学群体中，学习者对待外语阅读的方式正悄然发生转变。相比死记硬背孤立的单词表，越来越多读者选择每天早晨阅读精简的双语新闻。"
-        },
-        {
-          "en": "Educators point out that reading authentic articles helps learners grasp subtle nuances that standard textbooks often miss. When an unfamiliar phrase appears in a real story, the surrounding context acts as a natural memory anchor.",
-          "zh": "教育工作者指出，阅读原汁原味的文章有助于学习者把握传统教材常忽略的细微差别。当陌生短语出现在真实报道中时，上下文语境本身就是天然的记忆锚点。"
-        },
-        {
-          "en": "Interactive features such as instant word lookup and blind translation practice further lower the friction of tackling challenging passages. Learners can test their own Chinese rendering before revealing the reference version.",
-          "zh": "即时划词查询与盲译练习等交互功能，进一步降低了攻克难段时的阻力。学习者可以先尝试自己译成中文，再对照官方参考译文。"
-        },
-        {
-          "en": "Still, language specialists emphasize that technology is only a catalyst. Consistency—spending even fifteen focused minutes a day with quality journalism—remains the decisive factor behind lasting fluency.",
-          "zh": "不过，语言专家强调技术只是催化剂。持之以恒——哪怕每天只花十五分钟专注精读优质新闻——依然是获得持久流利度的决定性因素。"
         }
       ]
     }
