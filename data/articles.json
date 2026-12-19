@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18 02:00 UTC",
+  "updatedAt": "2026-12-19 01:57 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,57 @@
       ]
     },
     {
+      "id": "bbc-6ab49ac5",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-19",
+      "readTime": "2 分钟",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "titleZh": "",
+      "summary": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firm",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
+          "zh": ""
+        },
+        {
+          "en": "Companies found to have breached the UK's safety rules can face fines of up to 10% of their global turnover or Â£18m, whichever is greater - something Meta argued to be \"disproportionate\".",
+          "zh": ""
+        },
+        {
+          "en": "But High Court judges handed down a ruling in Ofcom's favour on Friday, concluding it was within the regulator's powers to issue such a fine and recover costs of running its regime through fees based on a firm's worldwide revenue.",
+          "zh": ""
+        },
+        {
+          "en": "A Meta spokesperson said the company was \"disappointed by the outcome\".",
+          "zh": ""
+        },
+        {
+          "en": "\"This was a narrow legal challenge about the rules for how Ofcom can set fees and potential penalties under the Online Safety Act, reflecting concerns shared by others in the tech industry,\" they said.",
+          "zh": ""
+        },
+        {
+          "en": "\"We look forward to continuing to work constructively with Ofcom as it implements the Act.\"",
+          "zh": ""
+        },
+        {
+          "en": "A Meta spokesperson told the BBC in September the company believed fees and penalties \"should be based on the services being regulated in the countries they're being regulated in\" rather than being based on worldwide revenue.",
+          "zh": ""
+        },
+        {
+          "en": "\"This would still allow Ofcom to impose the largest fines in UK corporate history,\" they said.",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-be523422",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "readTime": "2 分钟",
       "title": "TikTok fined â¬1.9bn and told to stop 'addictive features'",
       "titleZh": "",
@@ -144,7 +190,7 @@
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "readTime": "2 分钟",
       "title": "Meta launches changes for teens in US following $18bn settlement",
       "titleZh": "",
@@ -779,52 +825,6 @@
         },
         {
           "en": "\"The university route is important, but it's not for everybody, and I want to see a school system in England that offers a path for every young person, that sets them all up for life,\" he said.",
-          "zh": ""
-        }
-      ]
-    },
-    {
-      "id": "bbc-412300fa",
-      "source": "BBC Learning English",
-      "category": "BBC Learning / Education · 自动同步",
-      "level": "B1-B2",
-      "date": "2026-12-02",
-      "readTime": "2 分钟",
-      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-      "titleZh": "",
-      "summary": "Education Secretary Lucy Powell in the Commons",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-      "paragraphs": [
-        {
-          "en": "Education Secretary Lucy Powell in the Commons",
-          "zh": ""
-        },
-        {
-          "en": "Secondary schools in England will be given more freedom to offer teenagers creative and technical subjects at GCSE level in a major shake-up of the curriculum.",
-          "zh": ""
-        },
-        {
-          "en": "Education Secretary Lucy Powell said the revamp would widen routes to success so young people could \"find their passions\".",
-          "zh": ""
-        },
-        {
-          "en": "Pupils will still be expected to study maths, English, and science, but will also have a broader choice of four other subjects to reflect their interests and talents.",
-          "zh": ""
-        },
-        {
-          "en": "Speaking on the BBC's Sunday with Laura Kuenssberg programme, Powell said the curriculum had become too narrow under Conservative governments - but shadow home secretary Chris Philp accused her of \"dumbing down\" the nation's education.",
-          "zh": ""
-        },
-        {
-          "en": "Powell's plans will see pupils studying subjects from at least two out of four areas - humanities and social sciences, creative subjects, technical-vocational learning and languages.",
-          "zh": ""
-        },
-        {
-          "en": "This means they could choose not to study some key humanities subjects like history, geography or learning a foreign language if they pick creative or technical options instead.",
-          "zh": ""
-        },
-        {
-          "en": "The changes go significantly further than proposals from a review carried out last year for the government.",
           "zh": ""
         }
       ]
