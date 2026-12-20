@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19 01:57 UTC",
+  "updatedAt": "2026-12-20 01:45 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,57 @@
       ]
     },
     {
+      "id": "bbc-468018ed",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-20",
+      "readTime": "2 分钟",
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+      "titleZh": "",
+      "summary": "Labour peer and ex-minister Lord Chris Smith said he would \"fight the disproportionate action b",
+      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "Labour peer and ex-minister Lord Chris Smith said he would \"fight the disproportionate action being taken against me\"",
+          "zh": ""
+        },
+        {
+          "en": "The University of Cambridge says its chancellor, the Labour peer Lord Chris Smith, has temporarily stepped back from some official duties following allegations of serious misconduct.",
+          "zh": ""
+        },
+        {
+          "en": "The university confirmed it had been investigating allegations \"involving inappropriate staff-student relationships\" during the ex-cabinet minister's time as master of Pembroke College, and said he has stepped back on an \"interim basis\".",
+          "zh": ""
+        },
+        {
+          "en": "The 75-year-old denied misconduct \"in the strongest terms\" and said he regretted a \"consensual kiss I had almost a decade ago\".",
+          "zh": ""
+        },
+        {
+          "en": "The peer told the Telegraph , external newspaper that the university was acting in a \"grossly disproportionate\" way following the controversy involving Prof Jason Arday.",
+          "zh": ""
+        },
+        {
+          "en": "Arday was found dead weeks after resigning from his position at Cambridge over accusations of plagiarism in his PhD - which were not upheld by Liverpool John Moores University - and sustained public criticism surrounding claims about his achievements.",
+          "zh": ""
+        },
+        {
+          "en": "Prior to becoming University of Cambridge chancellor, Lord Smith was responsible for overseeing the finances and day-to-day running of Pembroke College between 2015 and 2025 in a paid staff position.",
+          "zh": ""
+        },
+        {
+          "en": "The University of Cambridge said it and Pembroke College had received complaints in April \"alleging inappropriate behaviour\" during that period, including \"serious misconduct involving inappropriate staff-student relationships\", as well as breaches of the college's standards of conduct.",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-6ab49ac5",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "readTime": "2 分钟",
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
       "titleZh": "",
@@ -144,7 +190,7 @@
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "readTime": "2 分钟",
       "title": "TikTok fined â¬1.9bn and told to stop 'addictive features'",
       "titleZh": "",
@@ -160,7 +206,7 @@
           "zh": ""
         },
         {
-          "en": "Henna Virkkunen, the one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\".",
+          "en": "Henna Virkkunen, one of the commissioners responsible for technology, said TikTok \"functions like a slot machine, that even minors can access 24/7\".",
           "zh": ""
         },
         {
@@ -779,52 +825,6 @@
         },
         {
           "en": "\"The new curriculum is knowledge rich, with the skills and know-how needed to succeed in the modern age,\" she said.",
-          "zh": ""
-        }
-      ]
-    },
-    {
-      "id": "bbc-41f10c28",
-      "source": "BBC Learning English",
-      "category": "BBC Learning / Education · 自动同步",
-      "level": "B1-B2",
-      "date": "2026-12-02",
-      "readTime": "2 分钟",
-      "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
-      "titleZh": "",
-      "summary": "Rochdale school pupils react to national curriculum changes",
-      "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
-      "paragraphs": [
-        {
-          "en": "Rochdale school pupils react to national curriculum changes",
-          "zh": ""
-        },
-        {
-          "en": "The government has announced an overhaul of what is taught in England's schools and how it's assessed.",
-          "zh": ""
-        },
-        {
-          "en": "Education Secretary Lucy Powell said she wanted school to be \"unmissable\" in a statement setting out the plans on Monday afternoon.",
-          "zh": ""
-        },
-        {
-          "en": "Schools are set to start teaching the new curriculum from September 2028, with updated GCSE subjects being introduced in phases from September 2029.",
-          "zh": ""
-        },
-        {
-          "en": "Education is devolved, which means these changes only apply to schools in England and will not impact the systems in place across the rest of the UK.",
-          "zh": ""
-        },
-        {
-          "en": "We had already heard on Monday that the government wants to switch up what is taught at GCSE, with new creative and technical subjects introduced, from AI to healthcare.",
-          "zh": ""
-        },
-        {
-          "en": "Prime Minister Andy Burnham told the BBC some young people were \"not thriving in the school environment at this moment\" and the system needed \"parity between academic and technical education\".",
-          "zh": ""
-        },
-        {
-          "en": "\"The university route is important, but it's not for everybody, and I want to see a school system in England that offers a path for every young person, that sets them all up for life,\" he said.",
           "zh": ""
         }
       ]
