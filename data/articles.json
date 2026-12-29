@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28 02:44 UTC",
+  "updatedAt": "2026-12-29 04:35 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,57 @@
       ]
     },
     {
+      "id": "bbc-2c969fbc",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-29",
+      "readTime": "2 分钟",
+      "title": "Special educational needs reform rollout 'patchy', minister says",
+      "titleZh": "",
+      "summary": "The rollout of a major part of the government's plans to reform the special educational needs a",
+      "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "The rollout of a major part of the government's plans to reform the special educational needs and disabilities (SEND) system in England is currently \"patchy\" and a \"huge postcode lottery\", the schools minister has said.",
+          "zh": ""
+        },
+        {
+          "en": "Georgia Gould was speaking to BBC Radio 4's Woman's Hour about the new \"Experts at Hand\" scheme, which sees specialist staff go into mainstream schools to give pupils extra support with communication or undiagnosed SEND needs.",
+          "zh": ""
+        },
+        {
+          "en": "However, councils have warned of a \"chronic short supply\" of speech and language therapists and other specialists needed to run the scheme.",
+          "zh": ""
+        },
+        {
+          "en": "The minister said the government was \"absolutely determined\" to provide equal access to support across the country.",
+          "zh": ""
+        },
+        {
+          "en": "The Experts at Hand scheme has been available to pupils in England's mainstream schools since September, with the government committing Â£1.8bn over the next three years to help areas build up their offers of support.",
+          "zh": ""
+        },
+        {
+          "en": "It is a key part of the government's plans to make mainstream schools more inclusive as it overhauls the special educational needs system in England.",
+          "zh": ""
+        },
+        {
+          "en": "The scheme brings speech and language therapists, educational psychologists, occupational therapists and specialist teaching staff from local special schools into mainstream classes, to offer early support to children who need it without having to wait for a diagnosis or assessment.",
+          "zh": ""
+        },
+        {
+          "en": "The professionals will work with the whole class or small groups, and will also support teachers to recognise pupils' needs - including difficulties with talking and understanding words, managing emotions, or fine motor skills such as holding a pencil.",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-468018ed",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "readTime": "2 分钟",
       "title": "Cambridge chancellor denies misconduct towards students after university investigation",
       "titleZh": "",
@@ -144,7 +190,7 @@
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "readTime": "2 分钟",
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
       "titleZh": "",
@@ -779,52 +825,6 @@
         },
         {
           "en": "\"I think more people than you think are not [that] joyful at Christmas,\" she says. \"[It's] somewhat comforting to know that you're not alone in that.\"",
-          "zh": ""
-        }
-      ]
-    },
-    {
-      "id": "bbc-14a7ee67",
-      "source": "BBC Learning English",
-      "category": "BBC Learning / Education · 自动同步",
-      "level": "B1-B2",
-      "date": "2026-12-02",
-      "readTime": "2 分钟",
-      "title": "New curriculum will prepare 'children for the future', minister tells MPs",
-      "titleZh": "",
-      "summary": "Education Secretary Lucy Powell described the reforms as \"once-in-a-generation\"",
-      "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-      "paragraphs": [
-        {
-          "en": "Education Secretary Lucy Powell described the reforms as \"once-in-a-generation\"",
-          "zh": ""
-        },
-        {
-          "en": "The government's curriculum overhaul in England will prepare young people for the future, Education Secretary Lucy Powell has told MPs.",
-          "zh": ""
-        },
-        {
-          "en": "Unveiling the new plans, which she described as the \"biggest transformation in a generation\", Powell said it was the government's job to ensure young people were not stuck in \"some bygone past\".",
-          "zh": ""
-        },
-        {
-          "en": "Among the plans is the introduction of vocational GCSEs, which will give more space to new subjects from artificial intelligence (AI) to healthcare.",
-          "zh": ""
-        },
-        {
-          "en": "Responding to Powell's statement in the House of Commons, her Conservative counterpart Laura Trott said Labour were \"taking a wrecking ball to school standards in this country\".",
-          "zh": ""
-        },
-        {
-          "en": "Trott previously accused Labour of \"watering down\" core subjects such as science, describing the changes as a \"disaster\" for children.",
-          "zh": ""
-        },
-        {
-          "en": "Announcing the plans on Monday, Powell said it is not necessary to choose between knowledge and skills, telling MPs that \"young people need both\".",
-          "zh": ""
-        },
-        {
-          "en": "\"The new curriculum is knowledge rich, with the skills and know-how needed to succeed in the modern age,\" she said.",
           "zh": ""
         }
       ]
