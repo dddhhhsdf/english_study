@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30 03:21 UTC",
+  "updatedAt": "2026-12-31 03:31 UTC",
   "articles": [
     {
       "id": "cd-d9cb1fbb",
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "readTime": "6 分钟",
       "title": "Do you ever get that feeling that there aren't enough hours in the day? That time is som…",
       "titleZh": "研究：置身大自然会对你体验时间的方式产生深远影响 Being in nature has a profound effect on how you experience time 中国日报网  \n              2024-09-05 15:01",
@@ -60,7 +60,7 @@
       "source": "China Daily",
       "category": "双语新闻 · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "readTime": "2 分钟",
       "title": "The exports of China's sporting goods and equipment surged 16.7 percent year-on-year in…",
       "titleZh": "【双语财讯】“中国造”体育用品出口火热 中国已成为全球最大体育用品出口国 China sees rapid growth of sporting goods exports 中国日报网  \n              2024-09-03 15:15",
@@ -94,11 +94,103 @@
       ]
     },
     {
+      "id": "bbc-e55c98c9",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-31",
+      "readTime": "2 分钟",
+      "title": "Mums who pushed for online safety changes get New Year Honours",
+      "titleZh": "",
+      "summary": "Ruth Moss has been awarded an MBE for her services to online safety for children after more tha",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "Ruth Moss has been awarded an MBE for her services to online safety for children after more than a decade of campaigning",
+          "zh": ""
+        },
+        {
+          "en": "Three mothers who have campaigned to protect children from online harm have been recognised in the New Year Honours.",
+          "zh": ""
+        },
+        {
+          "en": "Lorin LaFave Gordon, whose 14-year-old son Breck was groomed online and murdered in 2014, has been awarded an MBE for her work raising awareness of the dangers of online predators.",
+          "zh": ""
+        },
+        {
+          "en": "Ruth Moss, whose 13-year-old daughter Sophie took her own life in 2014, has also been awarded an MBE for her campaigning. Sophie had viewed online content promoting self-harm and suicide.",
+          "zh": ""
+        },
+        {
+          "en": "Kim Campbell has also received an MBE after launching a petition to ban under-16s from having social media accounts.",
+          "zh": ""
+        },
+        {
+          "en": "The government will implement the ban in 2027 for social media sites with \"harmful features\".",
+          "zh": ""
+        },
+        {
+          "en": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
+          "zh": ""
+        },
+        {
+          "en": "Moss told the BBC that 2026 was \"monumental for highlighting the harms of social media\" and society has \"changed a lot in its attitude\" to the issue in recent years.",
+          "zh": ""
+        }
+      ]
+    },
+    {
+      "id": "bbc-d7dd80a0",
+      "source": "BBC Learning English",
+      "category": "BBC Learning / Education · 自动同步",
+      "level": "B1-B2",
+      "date": "2026-12-31",
+      "readTime": "2 分钟",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "titleZh": "",
+      "summary": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m , external to settle a",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "paragraphs": [
+        {
+          "en": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m , external to settle allegations its platform was deliberately designed to be addictive to young users.",
+          "zh": ""
+        },
+        {
+          "en": "The agreement follows an investigation involving 38 US attorneys general into the social media platform's impact on children, including mental health risks and online exploitation.",
+          "zh": ""
+        },
+        {
+          "en": "The firm expects to pay $350m initially, with the figure potentially rising to $500m if additional states join. Payments will be spread over eight years.",
+          "zh": ""
+        },
+        {
+          "en": "Under the agreement, Snapchat said it would introduce features such as daily screen-time limits, nighttime restrictions and stronger parental controls for some teenage users in the US.",
+          "zh": ""
+        },
+        {
+          "en": "Snap agreed to set the daily time limit to 90 minutes but reduce it to 1 hour if competitors such as TikTok agree to similar terms.",
+          "zh": ""
+        },
+        {
+          "en": "The company said it will also improve age verification, introduce safeguards against inappropriate images and give parents greater visibility into their children's friend lists and group chats.",
+          "zh": ""
+        },
+        {
+          "en": "Cosmetic procedure image filters will also be banned for users under 18.",
+          "zh": ""
+        },
+        {
+          "en": "The new restrictions will apply to users aged 13 to 17 in participating US states, although the company has indicated it hopes to expand the protections nationwide as more states join the agreement.",
+          "zh": ""
+        }
+      ]
+    },
+    {
       "id": "bbc-2c969fbc",
       "source": "BBC Learning English",
       "category": "BBC Learning / Education · 自动同步",
       "level": "B1-B2",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "readTime": "2 分钟",
       "title": "Special educational needs reform rollout 'patchy', minister says",
       "titleZh": "",
@@ -733,98 +825,6 @@
         },
         {
           "en": "\"Its not just the cameras themselves. It's Ofsted having the ability to review them, the management team of nurseries using them effectively,\" he said.",
-          "zh": ""
-        }
-      ]
-    },
-    {
-      "id": "bbc-65b14855",
-      "source": "BBC Learning English",
-      "category": "BBC Learning / Education · 自动同步",
-      "level": "B1-B2",
-      "date": "2026-12-04",
-      "readTime": "2 分钟",
-      "title": "Badenoch brands school plans 'evil' in angry clash with PM",
-      "titleZh": "",
-      "summary": "Watch: Badenoch says Labour will \"destroy\" childrenâs life chances with \"evil\" school plans",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
-      "paragraphs": [
-        {
-          "en": "Watch: Badenoch says Labour will \"destroy\" childrenâs life chances with \"evil\" school plans",
-          "zh": ""
-        },
-        {
-          "en": "Kemi Badenoch has denounced Labour's plans for the school curriculum in England as \"evil\", in angry Commons exchanges with Andy Burnham.",
-          "zh": ""
-        },
-        {
-          "en": "Speaking at Prime Minister's Questions, the Tory leader accused ministers of \"dumbing down\" subjects with changes that would \"destroy educational outcomes\" for a generation of pupils.",
-          "zh": ""
-        },
-        {
-          "en": "But the prime minister said the proposals had been widely welcomed, and would widen life opportunities for a greater number of school leavers.",
-          "zh": ""
-        },
-        {
-          "en": "And he rounded on the Tory education record, accusing the party of ignoring technical education and turning schools into \"exam factories\".",
-          "zh": ""
-        },
-        {
-          "en": "The changes unveiled on Monday would create a raft of new creative and technical GCSEs such as ceramics, robotics and game design, with teenagers able to choose them instead of subjects like history and languages.",
-          "zh": ""
-        },
-        {
-          "en": "The mandatory grammar, punctuation and spelling test at Year 6 could also potentially be removed, with pupils assessed on their oracy - their speaking and listening skills - throughout the year.",
-          "zh": ""
-        },
-        {
-          "en": "Labour argues the changes will help prepare pupils for the modern world of work, but the Conservatives have claimed children in disadvantaged areas will be pressured not to follow academic subjects as a result.",
-          "zh": ""
-        }
-      ]
-    },
-    {
-      "id": "bbc-4c3e5439",
-      "source": "BBC Learning English",
-      "category": "BBC Learning / Education · 自动同步",
-      "level": "B1-B2",
-      "date": "2026-12-02",
-      "readTime": "2 分钟",
-      "title": "Navigating the first Christmas without a loved one - from those who have done it",
-      "titleZh": "",
-      "summary": "Becca Murphy printed out photos of the last Christmas she spent with her dad, Alex",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
-      "paragraphs": [
-        {
-          "en": "Becca Murphy printed out photos of the last Christmas she spent with her dad, Alex",
-          "zh": ""
-        },
-        {
-          "en": "A butcher by trade, Becca Murphy's father was in his element when it came to choosing the choicest cuts of meat for Christmas.",
-          "zh": ""
-        },
-        {
-          "en": "\"He would work his last day on Christmas Eve and he'd bring home the turkey, the ham, the pigs in blankets - everything,\" says Becca.",
-          "zh": ""
-        },
-        {
-          "en": "Her dad, Alex, died of a brain tumour aged 66 in February 2025, and last year was her family's first Christmas without him.",
-          "zh": ""
-        },
-        {
-          "en": "\"We didn't have anyone to carve the meat,\" says Becca, 25. \"Me and my mum just stared at the turkey.\"",
-          "zh": ""
-        },
-        {
-          "en": "Becca and other families share their stories and give advice on how to cope with your first Christmas without a loved one.",
-          "zh": ""
-        },
-        {
-          "en": "Becca, from Manchester, says it helps her to remember lots of families are going through something similar.",
-          "zh": ""
-        },
-        {
-          "en": "\"I think more people than you think are not [that] joyful at Christmas,\" she says. \"[It's] somewhat comforting to know that you're not alone in that.\"",
           "zh": ""
         }
       ]
